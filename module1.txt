@@ -1,0 +1,23 @@
+INTERNET:
+     * Not a single individual or group owns internet.
+     * A world wide collection of interconnected networks that corporate
+           to exchange information using common standards.
+     *Connects millions of computers globally via telephonewires, fiber-optic cables,
+            wireless transmission, and satellite.
+
+SCALE OF NETWORKS:
+    *Small Home Networks: Connect a few computers to each other and the internet.
+    *SOHO(Smaoo Office/Home Office): Allows computers in a home or remote office to Connect
+           to a network.
+    *Medium to Large Networks:Used by corporations and schools. can span many locations 
+           with hundreds or thousands of interconnected hosts.
+        
+EVERY DAY CONNECTED DEVICES:
+    *Personal Device: Smartphone, tablets, smartwatches, and smart flasses.
+    *Smarty Home: Security system, appliances, smart TVs, and gaming consoles.
+    *Outside the Home: Smart cars, RFID tags, sensors, and connected medical devices.
+
+
+*RFID tage:
+Radio frequency identification , they are device that use radio waves to identify and transmit
+stored data about an object to a reader.(basically like a tracker )
