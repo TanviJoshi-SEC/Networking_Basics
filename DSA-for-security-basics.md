@@ -30,3 +30,18 @@
 ### 3. SQL Injection (SQLi) Prevention
 * SQLi happens when untrusted input is concatenated directly into SQL queries.
 * **Prevention:** Use parameterized queries / prepared statements, input validation, and least-privilege database accounts.
+
+# DSA Concepts & Security Context
+
+## Key Concepts Revised
+* **Binary Search:** Works on sorted arrays; repeatedly halves search space (O(log n)).
+* **Bubble Sort:** Compares adjacent elements and swaps them (O(n²)).
+* **Merge Sort / Quick Sort:** Divide-and-conquer sorting algorithms.
+* **Stack:** LIFO (Last In, First Out) — push/pop.
+* **Queue:** FIFO (First In, First Out) — enqueue/dequeue.
+* **Singly Linked List:** Dynamic list of nodes connected by pointers.
+
+## Why DSA Matters in Cybersecurity
+* **Log Analysis & Searching:** Fast search/sorting helps process large security logs efficiently.
+* **Algorithmic Complexity:** Understanding O(n) vs O(log n) helps identify performance bottlenecks and DoS/brute-force risks.
+* **Memory & Data Structures:** Linked lists, stacks, and queues appear in exploit analysis, packet buffers, and malware behavior tracing.
